@@ -10,12 +10,12 @@
 
 # Other pages and important info:
 
-[Specification](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
+* [Specification](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
 
-[Files Info](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Application-Files)
+* [Files Info](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Application-Files)
 
-[Data Base](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/DataBase-Sceme)
+* [Data Base](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/DataBase-Sceme)
 
-[Diagramm&Scenaries](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Functional-Preferences)
+* [Diagramm&Scenaries](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Functional-Preferences)
 
-[Presentation](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Project-Presentation)
+* [Presentation](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Project-Presentation)
