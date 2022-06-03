@@ -5,3 +5,6 @@
 
 # Link to sql-file 
 
+SQL-file stored in Google Srive:
+https://drive.google.com/file/d/1JJQ1AbmioY6lVxIbXAnSFGl4Y1sBX4Fj/view?usp=sharing
+
