@@ -1,7 +1,6 @@
 # Data Base sceme:
 
-
-![photo_2022-06-03_21-00-02-removebg-preview (1)](https://user-images.githubusercontent.com/78850311/171947260-f801cfeb-7ec3-4751-8a8b-3c853b68c2f0.png)
+![photo_2022-06-03_21-00-02-removebg-preview (7)](https://user-images.githubusercontent.com/78850311/171948364-f3155fc4-757c-4612-8f5f-10202c67a16b.png)
 
 
 # Link to sql-file 
