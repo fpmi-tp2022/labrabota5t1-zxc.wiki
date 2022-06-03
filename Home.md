@@ -5,6 +5,6 @@ some text
 
 # Other pages and important info:
 
-[some links](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
+[specification](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
 
-[files info]https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Application-Files
+[files info](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Application-Files)
