@@ -5,4 +5,4 @@ some text
 
 # Other pages and important info:
 
-some links
+[some links](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
