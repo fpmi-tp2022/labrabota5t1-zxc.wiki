@@ -8,3 +8,5 @@ some text
 [specification](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Additional-Specification)
 
 [files info](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/Application-Files)
+
+[Data Base](https://github.com/fpmi-tp2022/labrabota5t1-zxc/wiki/DataBase-Sceme)
