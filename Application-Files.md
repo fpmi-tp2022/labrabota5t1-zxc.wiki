@@ -1,7 +1,6 @@
-# Files diagramm
+# Files diagramm<br>
 
 some diagramm
 
-# Description
-
-some text
+# Description<br>
+Диаграмма файлов нашего консольного приложения, которая иллюстрирует файлы, типы, атрибуты, функции и отношения.<br>
