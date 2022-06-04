@@ -17,6 +17,6 @@
 
 some diagramm
 
-# Scenarios:
+# Scenaries:
 
-some scenarios
+some scenaries
