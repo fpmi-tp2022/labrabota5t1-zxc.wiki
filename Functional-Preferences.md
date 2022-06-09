@@ -14,9 +14,7 @@
 #### 6.Создать функцию<br>
 Описание: на указанную дату выводит всю информацию о совершенных сделках(*).<br>
 # Use-Case Diagramm
-
-some diagramm
-
+![image_2022-06-09_22-06-57](https://user-images.githubusercontent.com/78850311/172925682-236ea650-008a-48a4-ba7f-8156ce327fd4.png)<br>
 # Scenaries:
 
 some scenaries
