@@ -1,15 +1,7 @@
 # Restrictions
-
-some restrictions
-
+don't use built-in functions<br>
 # Securiry Requirements
-
-some text
-
+Implemented encryption algorithm for user securiry<br>
 # Reliability Requirements
+System must be compatible with Windows, Linux.<br>
 
-some text
-
-# Additional Requirements
-
-some text
